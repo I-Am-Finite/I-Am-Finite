@@ -8,47 +8,49 @@
   <img src="./assets/divider.svg" width="100%" />
 </div>
 
-> *The next epoch of computation is not linear. It is spatial, geometric, and photonic.*
+> *Deterministic, machine-checked computation for post-Moore hardware.*
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" />
 </div>
 
 ### 01 / THE DIRECTIVE
-We are colliding with the physical limits of traditional silicon architectures. Moving forward requires a fundamental reimagining of how logic maps to physical space. My work operates at this exact bleeding edge—engineering the substrates, algorithms, and physical hardware for geometric and photonic compute.
+Founder & CEO of **Chroma Labs, Inc.** (Texas C-Corporation · Veteran-Owned · SAM.gov Verified · NSF I-Corps).
 
-If the tool doesn't exist, I forge it. From bare-metal Rust to advanced infosec protocols, I leverage an unrestricted arsenal to solve structurally impossible problems. 
-
-<div align="center">
-  <img src="./assets/topology.svg" width="100%" alt="Geometric Topology"/>
-</div>
-
-### 02 / CURRENT VECTORS
-- **Chroma Labs** — Architecting the future of geometric compute.
-- **Hardware Synthesis** — Designing non-standard computational topologies.
-- **Applied Algorithms** — Translating theoretical math into high-throughput bare-metal execution.
-- **Offensive Security** — Exploiting and securing edge-case systems.
+My engineering work focuses on formal verification workflows in **Lean 4**, cache-local bare-metal systems in **C23, Rust, and CUDA**, and high-assurance software architectures designed to confront the modern memory and energy wall.
 
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" />
+  <img src="./assets/topology.svg" width="100%" alt="Compute Topology"/>
 </div>
 
-### 03 / THE ARSENAL
-![Rust](https://img.shields.io/badge/Rust-050505?style=for-the-badge&logo=rust&logoColor=555555&labelColor=0A0A0A) ![C++](https://img.shields.io/badge/C%2B%2B-050505?style=for-the-badge&logo=c%2B%2B&logoColor=555555&labelColor=0A0A0A) ![Python](https://img.shields.io/badge/Python-050505?style=for-the-badge&logo=python&logoColor=555555&labelColor=0A0A0A) ![Linux](https://img.shields.io/badge/Linux-050505?style=for-the-badge&logo=linux&logoColor=555555&labelColor=0A0A0A)
-![Kali](https://img.shields.io/badge/Kali_Linux-050505?style=for-the-badge&logo=kali-linux&logoColor=555555&labelColor=0A0A0A) ![Wasm](https://img.shields.io/badge/WebAssembly-050505?style=for-the-badge&logo=webassembly&logoColor=555555&labelColor=0A0A0A) ![Hardware](https://img.shields.io/badge/Hardware-050505?style=for-the-badge&logo=microchip&logoColor=555555&labelColor=0A0A0A) ![InfoSec](https://img.shields.io/badge/InfoSec-050505?style=for-the-badge&logo=hackthebox&logoColor=555555&labelColor=0A0A0A)
+### 02 / FOCUS AREAS
+- **Chroma Labs, Inc.** — Deterministic & post-Moore compute architecture.
+- **Formal Verification** — Machine-checked correctness suites in Lean 4.
+- **Bare-Metal Systems** — High-throughput C23, Rust, and CUDA execution with strict register and SRAM locality.
+- **High-Assurance Security** — Constant-time cryptographic engineering and verifiable software supply chains.
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" />
 </div>
 
-### 04 / ENDPOINTS
-- **Network**: [chromalabs.cc](https://chromalabs.cc)
-- **Signal**: [linkedin.com/in/michaelreser](https://www.linkedin.com/in/michaelreser)
+### 03 / CORE STACK
+![Lean 4](https://img.shields.io/badge/Lean_4-050505?style=for-the-badge&logo=lean&logoColor=DFBC61&labelColor=0A0A0A) ![C23](https://img.shields.io/badge/C23-050505?style=for-the-badge&logo=c&logoColor=555555&labelColor=0A0A0A) ![Rust](https://img.shields.io/badge/Rust-050505?style=for-the-badge&logo=rust&logoColor=555555&labelColor=0A0A0A) ![CUDA](https://img.shields.io/badge/CUDA-050505?style=for-the-badge&logo=nvidia&logoColor=555555&labelColor=0A0A0A)
+![Python](https://img.shields.io/badge/Python-050505?style=for-the-badge&logo=python&logoColor=555555&labelColor=0A0A0A) ![Linux](https://img.shields.io/badge/Linux-050505?style=for-the-badge&logo=linux&logoColor=555555&labelColor=0A0A0A) ![Formal Verification](https://img.shields.io/badge/Formal_Verification-050505?style=for-the-badge&logoColor=DFBC61&labelColor=0A0A0A) ![Systems Architecture](https://img.shields.io/badge/Systems_Architecture-050505?style=for-the-badge&logoColor=DFBC61&labelColor=0A0A0A)
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" />
+</div>
+
+### 04 / VERIFIED PROFILES
+- **Company**: [chromalabs.cc](https://chromalabs.cc) · [Executive Directory](https://chromalabs.cc/company/directory)
+- **Organization**: [github.com/Chroma-Labs-Inc](https://github.com/Chroma-Labs-Inc)
+- **ORCID**: [0009-0003-1020-0348](https://orcid.org/0009-0003-1020-0348)
+- **LinkedIn**: [linkedin.com/in/michaelreser](https://www.linkedin.com/in/michaelreser/)
 
 <br>
 
 <div align="center">
   <img src="./assets/divider.svg" width="100%" />
   <br>
-  <sup><i>Finite in name. Infinite in scope.</i></sup>
+  <sup><i>Deterministic by design. Verified by proof.</i></sup>
 </div>
