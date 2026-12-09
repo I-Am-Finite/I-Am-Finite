@@ -6,7 +6,7 @@
 
 <div align="center">
   <h2>Michael Reser</h2>
-  <p><b>Founder, Chief Executive Officer, Chief Technology Officer &amp; Principal Systems Architect — <a href="https://chromalabs.cc">Chroma Labs, Inc.</a></b></p>
+  <p><b>Founder, Chief Executive Officer, &amp; Principal Systems Architect — <a href="https://chromalabs.cc">Chroma Labs, Inc.</a></b></p>
   <p>
     <img src="https://img.shields.io/badge/Texas_C--Corp-050505?style=for-the-badge&logoColor=DFBC61&labelColor=0A0A0A" alt="Texas C-Corp"/>
     <img src="https://img.shields.io/badge/U.S._Army_Veteran--Owned-050505?style=for-the-badge&logoColor=DFBC61&labelColor=0A0A0A" alt="U.S. Army Veteran-Owned"/>
