@@ -5,7 +5,6 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/michael_reser_avatar.png" width="136" alt="Michael Reser — Founder, CEO & CTO, Chroma Labs, Inc."/>
   <h2>Michael Reser</h2>
   <p><b>Founder, Chief Executive Officer, Chief Technology Officer &amp; Principal Systems Architect — <a href="https://chromalabs.cc">Chroma Labs, Inc.</a></b></p>
   <p>
