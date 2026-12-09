@@ -22,7 +22,7 @@
 > *One Standard. Every Reality. Every Machine.*
 
 ### 01 / THE MISSION
-Founder, CEO & CTO of [**Chroma Labs, Inc.**](https://chromalabs.cc) (Texas C-Corporation · U.S. Army Veteran-Owned · Non-FOCI U.S. Cap Table · 100% Company-Owned Proprietary IP · NSF Regional I-Corps Alumnus).
+Founder, Chief Executive Officer & Principal Systems Architect of [**Chroma Labs, Inc.**](https://chromalabs.cc) (Texas C-Corporation · U.S. Army Veteran-Owned · Non-FOCI U.S. Cap Table · 100% Company-Owned Proprietary IP · NSF Regional I-Corps Alumnus).
 
 We are building a unified, exact, deterministic standard of representation, measurement, and communication across scientific disciplines and computer architectures. Core engines deploy **purely as software on unmodified, off-the-shelf (COTS) commercial hardware today**—not `$10,000+` datacenter cards, and with zero custom silicon required—while scaling across workloads toward multi-node clusters, independent laboratory verification, and clean portability into post-Moore computing substrates.
 
